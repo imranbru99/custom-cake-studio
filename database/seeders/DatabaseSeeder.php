@@ -249,5 +249,7 @@ Staff: consult intake and studio updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
